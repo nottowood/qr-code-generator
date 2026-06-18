@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:3000/api/menu\" -Method Get)",
+      "PowerShell($body = @{total=115; received=200; change=85; items=@\\(@{menuItemId=1; quantity=1; price=50}, @{menuItemId=3; quantity=1; price=55}, @{menuItemId=15; quantity=1; price=10}\\)} | ConvertTo-Json -Depth 3; Invoke-RestMethod -Uri \"http://localhost:3000/api/orders\" -Method Post -Body $body -ContentType \"application/json; charset=utf-8\" | Select-Object id, total, received, change | ConvertTo-Json)",
+      "Bash(npm install *)",
+      "Bash(npx next *)",
+      "Bash(git --version)",
+      "Bash(gh --version)"
+    ]
+  }
+}
